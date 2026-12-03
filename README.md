@@ -167,6 +167,7 @@
 - [Multichain Auditor](https://github.com/0xJuancito/multichain-auditor) — by 0xJuancito  
   A repository with resources and tools for auditing multichain protocols.
 ### Solana
+- [Solana General Security Checklist](https://www.zealynx.io/resources/checklists/solana/general) — by Zealynx - A free browser-based checklist covering Solana account validation, PDAs, cross-program invocation, arithmetic, and Token-2022 risks.
 - [Solana Program Security Guide](https://www.helius.dev/blog/a-hitchhikers-guide-to-solana-program-security) — by Helius  
   A comprehensive hitchhiker's guide to Solana program security covering common vulnerabilities, attack vectors, and mitigation strategies for intermediate/advanced developers building on Solana.
 - [Solana Best Practices](https://github.com/slowmist/solana-smart-contract-security-best-practices) — by Slowmist  
