@@ -148,6 +148,7 @@
   Twitter thread discussing upgradability and proxy contract security.
 - [UUPS Proxy Security](https://www.rareskills.io/post/uups-proxy) — by Rareskills  
   Article analyzing the security of UUPS proxy pattern in Solidity.
+- [Solidity Upgrade Approval Checklist](https://neatkitlab.com/upgrade-review) — by Chain Casebook. Free worksheet with a worked example for recording proxy upgrade evidence, open items, owners, and the approval decision.
 
 ## 7. **Signature Attacks**
 - [Signature Replay Attacks](https://dacian.me/signature-replay-attacks#cmb200fic000009jrbs2y2cnw) — by Dacian  
