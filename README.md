@@ -45,6 +45,8 @@
   A Checklist to follow when protocols get hacked and handle smart contracts hack crisis.
 - [Practical Security Measures for Web3 Founders](https://www.youtube.com/watch?v=Wa--zO509bA) - Mehdi  SigmaPrime    
   This is a must watch and practical measures to take for every Web3 founders, developers & researchers.
+  - [Faultline Audit Checklists](https://faultline-sec.github.io/faultline/#checklists) — by Faultline
+  -   50 open-source questions for lending, AMMs, vaults, bridges and governance, each with why it matters and what to look for (version 0.x, open for review).
 
 ## 2. **ERC Standards & Edge Cases**
 ### ERC20
