@@ -45,6 +45,8 @@
   A Checklist to follow when protocols get hacked and handle smart contracts hack crisis.
 - [Practical Security Measures for Web3 Founders](https://www.youtube.com/watch?v=Wa--zO509bA) - Mehdi  SigmaPrime    
   This is a must watch and practical measures to take for every Web3 founders, developers & researchers.
+- [DeFi Due Diligence Checklist](https://defi-due-diligence.com/tools/defi-due-diligence-checklist/) - by DeFi Due Diligence  
+  A printable checklist for reviewing a DeFi protocol: contracts, admin keys, audits, team, legal entity and incidents, with where to look for each check.
 
 ## 2. **ERC Standards & Edge Cases**
 ### ERC20
