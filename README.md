@@ -83,6 +83,8 @@
   Repository documenting various blockchain bridge vulnerabilities and security considerations for cross-chain bridge implementations.
 - [LayerZero Security Research](https://lab.guardianaudits.com/encyclopedia-of-security-research/layerzero) — by Guardian Audits  
   Encyclopedia entry covering LayerZero protocol security research, vulnerabilities, and integration considerations.
+- [EVM L2, Bridge, and Rollup Security Checklist](https://hackerbane.com/research/evm-l2-bridge-and-rollup-security-checklist) — by Hackerbane  
+  Technical audit checklist covering cross-domain message replay, L1-to-L2 address aliasing, retryable tickets, sequencer forced-inclusion paths, and bridge proof validation.
 
 ## 4. **DeFi Protocols**
 - [AMM Audit Checklist](https://github.com/Decurity/audit-checklists/blob/master/amm.md) — by Decurity  
@@ -177,6 +179,8 @@
   Examples of security issues in Solana contracts.
 - [Solana Advanced Security](https://substack.com/home/post/p-164534668) — by Nirlin  
   Advanced security topics for Solana developers.
+- [Solana Program Audit Checklist](https://hackerbane.com/research/solana-program-audit-checklist) — by Hackerbane  
+  Rust and Anchor review checklist covering PDA seed collisions, signer/owner validation, CPI privilege escalation, account closing/reinitialization, and arithmetic safety.
 ### Arbitrum
 - [Arbitrum Integration Bugs](https://github.com/windhustler/Interoperability-Protocol-Security-Checklist/blob/main/audit-checklists/Arbitrum.md) — by Windhustler  
   Arbitrum Security pitfalls and integration guide.
